@@ -1,0 +1,12 @@
+# IDE配置
+.idea/
+# Python虚拟环境
+.venv/
+# ROS工作空间缓存
+build/
+devel/
+install/
+logs/
+# Python缓存
+__pycache__/
+*.pyc
